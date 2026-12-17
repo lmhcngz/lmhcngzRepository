@@ -1,0 +1,8 @@
+# YOLOv8 目标检测计数
+ultralytics>=8.2.0
+# 图片/视频读写
+opencv-python>=4.8.0
+# 数组运算（ultralytics 亦依赖）
+numpy>=1.23.0
+# 视频目标 ID 去重计数（ByteTrack）依赖，PRD F7 默认策略
+lap>=0.5.12

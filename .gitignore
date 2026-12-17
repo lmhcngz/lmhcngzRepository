@@ -1,0 +1,16 @@
+# 运行产物
+output/
+runs/
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# 虚拟环境
+.venv/
+venv/
+
+# 编辑器与系统文件
+.idea/
+.vscode/
+.DS_Store
